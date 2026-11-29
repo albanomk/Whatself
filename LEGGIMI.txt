@@ -1,6 +1,0 @@
-WhatsElf IA — installazione per il genitore
-1. Estrai lo ZIP e carica il progetto in un repository Git privato.
-2. In Netlify importa il repository come nuovo progetto. Il file netlify.toml configura pubblicazione e funzioni. Non usare il semplice trascinamento della cartella public: non installa il backend.
-3. Nelle variabili ambiente del progetto imposta OPENAI_API_KEY (chiave API con fatturazione attiva) e WHATSELF_PIN (codice lungo e casuale scelto da te). Non mettere la chiave nel codice HTML.
-4. Esegui il deploy. Apri il sito, premi l'ingranaggio e inserisci il codice. Prova la chat e il report.
-La cronologia rimane nel browser; fino a 100 messaggi vengono trasmessi al servizio IA per rispondere. Non inserire informazioni identificative o sensibili. Uso esclusivamente con supervisione del genitore. Il report è una finzione, non viene inviato. L'API ha costi a consumo separati da ChatGPT Plus. Il codice protegge le chiamate IA, non l'accesso alla pagina statica. Non è presente un limite di spesa applicativo. Configura avvisi di spesa e mantieni il codice privato. La modalità IA richiede connessione.
